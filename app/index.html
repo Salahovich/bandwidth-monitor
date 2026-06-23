@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Bandwidth Monitor</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="titlebar">
+    <span class="title">Bandwidth Monitor</span>
+    <div class="winbtns">
+      <button id="btn-min" title="Minimize">&#x2013;</button>
+      <button id="btn-close" title="Close">&times;</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-grid">
+      <div class="hero">
+        <div class="hero-lbl">Today</div>
+        <div class="hero-val"><span class="odo" id="today-val">—</span></div>
+        <div class="hero-sub" id="today-sub">↓ — · ↑ —</div>
+      </div>
+      <div class="hero">
+        <div class="hero-lbl">Last 3h</div>
+        <div class="hero-val"><span class="odo" id="last3h-val">—</span></div>
+        <div class="hero-sub" id="last3h-sub">↓ — · ↑ —</div>
+      </div>
+    </section>
+
+    <button class="expand-btn" id="expand-btn">
+      <span id="expand-lbl">Compare ranges</span>
+      <span class="chev" id="expand-chev">▾</span>
+    </button>
+
+    <section class="picker collapsed" id="picker">
+      <div class="picker-row">
+        <select id="range-sel">
+          <option value="yesterday">Yesterday</option>
+          <option value="week" selected>Last 7 Days</option>
+          <option value="month">This Month</option>
+          <option value="30days">Last 30 Days</option>
+          <option value="custom">Custom range…</option>
+        </select>
+      </div>
+      <div class="picker-val"><span class="odo" id="range-val">—</span></div>
+      <div class="picker-sub" id="range-sub">↓ — &nbsp;·&nbsp; ↑ —</div>
+      <div class="custom-inputs hidden" id="custom-inputs">
+        <input type="datetime-local" id="from-date" step="60" />
+        <span class="arrow">→</span>
+        <input type="datetime-local" id="to-date" step="60" />
+        <button id="calc-btn">Go</button>
+      </div>
+    </section>
+
+    <footer class="status">
+      <span id="status-dot" class="dot offline"></span>
+      <span id="status-text">connecting…</span>
+    </footer>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

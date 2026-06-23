@@ -1,0 +1,20 @@
+# secrets / runtime
+backend/config.json
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# go build artifacts
+backend/bandwidth-monitor.exe
+backend/bandwidth-monitor
+
+# electron / node
+app/node_modules/
+app/dist/
+app/out/
+
+# editor
+.vscode/
+.idea/
+*.swp

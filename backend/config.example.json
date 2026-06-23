@@ -1,0 +1,14 @@
+{
+  "router": {
+    "base_url": "https://192.168.100.1",
+    "username": "admin",
+    "password": "REPLACE_ME",
+    "insecure_skip_tls_verify": true
+  },
+  "poll_interval_seconds": 30,
+  "api": {
+    "listen_addr": "127.0.0.1:8765"
+  },
+  "db_path": "",
+  "download_from": "rx"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bandwidth-monitor",
+  "version": "0.1.0",
+  "description": "Small floating widget that tracks ISP bandwidth usage from a Huawei HG8145V5 router.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
